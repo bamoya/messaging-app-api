@@ -35,3 +35,6 @@ build/
 
 .mvn
 uploads/
+
+# Local dependencies, build outputs and caches
+*.class
